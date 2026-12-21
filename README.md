@@ -1,0 +1,2 @@
+# Oczyszczalnia
+Python OOP project
